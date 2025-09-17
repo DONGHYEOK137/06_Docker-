@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple JS Game</title>
+  <style>
+    body { text-align: center; font-family: Arial, sans-serif; }
+    #game { margin-top: 50px; }
+    button { font-size: 20px; padding: 10px 20px; }
+  </style>
+</head>
+<body>
+  <h1>Click Counter Game</h1>
+  <div id="game">
+    <p>Clicks: <span id="count">0</span></p>
+    <button id="clickBtn">Click me!</button>
+  </div>
+  <script>
+    let count = 0;
+    document.getElementById('clickBtn').onclick = () => {
+      count++;
+      document.getElementById('count').textContent = count;
+    };
+  </script>
+</body>
+</html>
